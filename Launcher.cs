@@ -7,11 +7,19 @@ using System.Diagnostics;
 using System.Drawing;
 using System.IO;
 using System.Net;
+using System.Reflection;
 using System.Security.Cryptography;
 using System.Text;
 using System.Threading;
 using System.Web.Script.Serialization;
 using System.Windows.Forms;
+
+[assembly: AssemblyTitle("Zika 99z")]
+[assembly: AssemblyDescription("Zika 99z - Atualizador e Launcher")]
+[assembly: AssemblyProduct("Zika 99z")]
+[assembly: AssemblyCompany("Zika 99z")]
+[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyFileVersion("1.0.0.0")]
 
 static class Program
 {
