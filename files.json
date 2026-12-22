@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.3",
+    "version":  "1.0.4",
     "files":  [
                   {
                       "path":  "ddraw.dll",
@@ -9,7 +9,7 @@
                   {
                       "path":  "Mega Rox Game.exe",
                       "size":  2433024,
-                      "sha256":  "aca933cdf9dc7184221fdf18cc8e32746c192331e1fc79b686ec772f4af65a1a"
+                      "sha256":  "e8a21b55bbc037938c2216bb379b65e0fa18f87eef14266385c426a940bf8fd9"
                   },
                   {
                       "path":  "Mega Rox.exe",
