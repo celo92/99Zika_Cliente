@@ -1,0 +1,35 @@
+{
+    "version":  "1.0.0",
+    "files":  [
+                  {
+                      "path":  "ddraw.dll",
+                      "size":  305318,
+                      "sha256":  "a2d6598c16ae5a96a5dd2abeaf1e696e0ffdd20bbdf10bb1dcaf2a0ee0999cae"
+                  },
+                  {
+                      "path":  "Mega Rox.exe",
+                      "size":  2433024,
+                      "sha256":  "aca933cdf9dc7184221fdf18cc8e32746c192331e1fc79b686ec772f4af65a1a"
+                  },
+                  {
+                      "path":  "Tibia.dat",
+                      "size":  465210,
+                      "sha256":  "9026b6a40703f3f85af252082cf55814c23cb0d3daf531002b0daf8a3747213d"
+                  },
+                  {
+                      "path":  "Tibia.otfi",
+                      "size":  188,
+                      "sha256":  "1859930089869e727fc02c269f7d4c254adbe86630cc4261520c80118f34eaa6"
+                  },
+                  {
+                      "path":  "Tibia.pic",
+                      "size":  1918489,
+                      "sha256":  "4b43d19a6a546b532a97d9017f9f7f49d30f35d1b990fa1e33178a4418722825"
+                  },
+                  {
+                      "path":  "Tibia.spr",
+                      "size":  44772554,
+                      "sha256":  "dbb00ee7a83343b0c95ea7c8d86d35ef9e312823d6582c1a3b166621ce7c5e67"
+                  }
+              ]
+}
