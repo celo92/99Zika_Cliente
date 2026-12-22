@@ -8,9 +8,9 @@ $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 $rootFull = [IO.Path]::GetFullPath($root).TrimEnd('\') + '\'
 
 # arquivos que NAO fazem parte da atualizacao
-$ignore = @('Updater.ps1', 'GerarManifesto.ps1', 'Atualizar.bat', 'config.json', 'files.json',
-            'LEIAME.txt', 'README.md', 'desktop.ini', 'Mega Rox.exe.bak',
-            'Launcher.cs', 'Compilar.bat', 'icon.ico', 'Mega Rox.exe.old')
+$ignore = @('Updater.ps1', 'GerarManifesto.ps1', 'Atualizar.bat', 'files.json',
+            'LEIAME.txt', 'README.md', 'desktop.ini', 'Zika 99z.exe.bak',
+            'Launcher.cs', 'Compilar.bat', 'icon.ico', 'Zika 99z.exe.old')
 
 $files = Get-ChildItem -Path $root -Recurse -File | Where-Object {
     $rel = $_.FullName.Substring($rootFull.Length)

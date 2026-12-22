@@ -1,20 +1,15 @@
 {
-    "version":  "1.0.4",
+    "version":  "1.0.5",
     "files":  [
+                  {
+                      "path":  "config.json",
+                      "size":  127,
+                      "sha256":  "ee8ecf0bc908ab67c6db3c3f27815fbbef5a217c79283ca815bd5230e13e5b95"
+                  },
                   {
                       "path":  "ddraw.dll",
                       "size":  305318,
                       "sha256":  "a2d6598c16ae5a96a5dd2abeaf1e696e0ffdd20bbdf10bb1dcaf2a0ee0999cae"
-                  },
-                  {
-                      "path":  "Mega Rox Game.exe",
-                      "size":  2433024,
-                      "sha256":  "e8a21b55bbc037938c2216bb379b65e0fa18f87eef14266385c426a940bf8fd9"
-                  },
-                  {
-                      "path":  "Mega Rox.exe",
-                      "size":  15872,
-                      "sha256":  "a0f157670f5ea61006bcaaa77a6fbcd944c8855294bbf5c2bbb2a1fbefb3713b"
                   },
                   {
                       "path":  "Tibia.dat",
@@ -35,6 +30,16 @@
                       "path":  "Tibia.spr",
                       "size":  44772554,
                       "sha256":  "dbb00ee7a83343b0c95ea7c8d86d35ef9e312823d6582c1a3b166621ce7c5e67"
+                  },
+                  {
+                      "path":  "Zika 99z Game.exe",
+                      "size":  2433024,
+                      "sha256":  "e8a21b55bbc037938c2216bb379b65e0fa18f87eef14266385c426a940bf8fd9"
+                  },
+                  {
+                      "path":  "Zika 99z.exe",
+                      "size":  15872,
+                      "sha256":  "a0f157670f5ea61006bcaaa77a6fbcd944c8855294bbf5c2bbb2a1fbefb3713b"
                   }
               ]
 }

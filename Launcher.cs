@@ -1,4 +1,4 @@
-﻿// Rox Launcher - vira o "Mega Rox.exe". Atualiza os arquivos e abre o jogo real.
+﻿// Zika 99z Launcher - vira o "Zika 99z.exe". Atualiza os arquivos e abre o jogo real.
 // Compilar com Compilar.bat (usa o csc.exe que ja vem no Windows). C# 5 / .NET 4.
 using System;
 using System.Collections;
@@ -41,7 +41,7 @@ class LauncherForm : Form
     string[] gameArgs;
     string root;
     string selfPath;
-    string gameExe = "Mega Rox Game.exe";
+    string gameExe = "Zika 99z Game.exe";
 
     public LauncherForm(string[] args)
     {
@@ -49,7 +49,7 @@ class LauncherForm : Form
         selfPath = Path.GetFullPath(Application.ExecutablePath);
         root = Path.GetDirectoryName(selfPath);
 
-        Text = "Rox - Atualizador";
+        Text = "Zika 99z - Atualizador";
         FormBorderStyle = FormBorderStyle.FixedDialog;
         MaximizeBox = false;
         MinimizeBox = false;
@@ -98,12 +98,12 @@ class LauncherForm : Form
     bool Ask(string msg)
     {
         bool r = false;
-        UI(delegate { r = MessageBox.Show(this, msg, "Rox", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) == DialogResult.Yes; });
+        UI(delegate { r = MessageBox.Show(this, msg, "Zika 99z", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) == DialogResult.Yes; });
         return r;
     }
     void Error(string msg)
     {
-        UI(delegate { MessageBox.Show(this, msg, "Rox", MessageBoxButtons.OK, MessageBoxIcon.Error); });
+        UI(delegate { MessageBox.Show(this, msg, "Zika 99z", MessageBoxButtons.OK, MessageBoxIcon.Error); });
     }
     void Quit() { UI(delegate { Close(); }); }
 
@@ -136,7 +136,7 @@ class LauncherForm : Form
             {
                 string json;
                 HttpWebRequest rq = (HttpWebRequest)WebRequest.Create(baseUrl + "files.json?t=" + DateTime.UtcNow.Ticks);
-                rq.UserAgent = "RoxLauncher";
+                rq.UserAgent = "Zika99zLauncher";
                 rq.Timeout = 15000;
                 rq.Headers.Add("Cache-Control", "no-cache");
                 using (WebResponse rs = rq.GetResponse())
@@ -277,7 +277,7 @@ class LauncherForm : Form
     static void Download(string url, string dest, Action<long> onBytes)
     {
         HttpWebRequest rq = (HttpWebRequest)WebRequest.Create(url);
-        rq.UserAgent = "RoxLauncher";
+        rq.UserAgent = "Zika99zLauncher";
         rq.Timeout = 30000;
         rq.ReadWriteTimeout = 30000;
         using (WebResponse rs = rq.GetResponse())
@@ -299,7 +299,7 @@ class LauncherForm : Form
     }
 
     // Troca o arquivo. O proprio launcher (em execucao) nao pode ser sobrescrito,
-    // mas pode ser renomeado: vira "Mega Rox.exe.old" e e apagado na proxima abertura.
+    // mas pode ser renomeado: vira "Zika 99z.exe.old" e e apagado na proxima abertura.
     void Replace(string tmp, string target)
     {
         if (string.Equals(Path.GetFullPath(target), selfPath, StringComparison.OrdinalIgnoreCase))

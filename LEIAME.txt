@@ -1,0 +1,57 @@
+﻿ZIKA 99Z UPDATER - atualizacao automatica do cliente
+================================================
+
+COMO FUNCIONA
+Os jogadores abrem "Atualizar.bat" (crie um atalho na area de trabalho, com o icone do jogo).
+Ele baixa o files.json do seu servidor, compara tamanho + SHA256 com os arquivos locais,
+baixa SO o que mudou (ex.: Tibia.spr de 44 MB so baixa se foi alterado) e abre o Zika 99z.exe.
+Se o servidor estiver fora do ar, ele abre o jogo normalmente.
+
+INSTALACAO (copie para a pasta "Cliente Zika 99z", ao lado do Zika 99z.exe)
+  Atualizar.bat, Updater.ps1, config.json
+(GerarManifesto.ps1 e so para voce, o administrador. Nao precisa ir para os jogadores.)
+
+CONFIGURACAO
+Edite config.json e troque UpdateUrl pela pasta publica do seu servidor, terminando em /
+  Ex.: "UpdateUrl": "https://raw.githubusercontent.com/celo92/99Zika_Cliente/main/"
+Qualquer hospedagem de arquivos estaticos serve (site, VPS, GitHub Pages, S3, etc).
+Obs: GitHub Releases/Pages tem limite de 100 MB por arquivo - o Tibia.spr (44 MB) cabe.
+
+PUBLICANDO UMA ATUALIZACAO (voce, administrador)
+ 1. Deixe uma pasta com o cliente completo e ja atualizado (ex.: troque o Tibia.spr).
+ 2. Copie GerarManifesto.ps1 para essa pasta e rode no PowerShell:
+        .\GerarManifesto.ps1 -Version 1.0.1
+    Isso cria o files.json com o hash de todos os arquivos.
+ 3. Envie para a pasta de update do servidor: o files.json + todos os arquivos
+    (mantendo subpastas), de modo que  UpdateUrl + "Tibia.spr"  baixe o arquivo.
+ Pronto: na proxima vez que o jogador abrir o Atualizar.bat, recebe a mudanca.
+
+SEGURANCA
+ - Cada arquivo baixado e verificado por SHA256 antes de substituir o original.
+ - Arquivos que tentam sair da pasta do cliente sao ignorados.
+ - Use https:// na UpdateUrl. Quem controla o servidor controla o que roda nos PCs dos jogadores
+   (inclusive o .exe e a ddraw.dll), entao proteja o acesso a essa pasta.
+ - Zika 99z.exe nao e atualizado enquanto o jogo estiver aberto (o Windows trava o arquivo);
+   o updater avisa e o jogador so precisa fechar o jogo e abrir de novo.
+ - O Updater.ps1 em si nao se atualiza sozinho; se um dia precisar mudar, envie o novo arquivo.
+
+ARQUIVOS GRANDES (> 25 MB, ex.: Tibia.spr) NO GITHUB
+O upload pelo navegador do GitHub recusa arquivos acima de 25 MB. Solucao sem instalar nada:
+ 1. No repositorio: Releases > Create a new release > tag "v1" > arraste o Tibia.spr (aceita ate 2 GB) > Publish.
+ 2. Gere o manifesto informando a pasta da release:
+      .\GerarManifesto.ps1 -Version 1.0.0 -ReleaseBase https://github.com/celo92/99Zika_Cliente/releases/download/v1/
+    Arquivos acima de 25 MB recebem um campo "url" apontando para a release; o launcher baixa de la.
+ 3. Suba o files.json no repositorio (Add file > Upload files).
+ Ao trocar o Tibia.spr no futuro, crie uma release nova (v2) e gere o manifesto com .../download/v2/
+
+LAUNCHER AUTOMATICO (Zika 99z.exe que atualiza sozinho)
+Em vez do Atualizar.bat, o jogador abre o proprio "Zika 99z.exe", que atualiza e abre o jogo.
+Montagem (voce, administrador, na pasta 99Zika_Cliente):
+ 1. Renomeie o exe ORIGINAL do jogo para:  Zika 99z Game.exe
+ 2. Coloque na pasta: Launcher.cs, Compilar.bat e config.json (o do kit, com "Executable": "Zika 99z Game.exe").
+ 3. De dois cliques em Compilar.bat. Ele gera um novo "Zika 99z.exe" (o launcher) com o icone do jogo.
+ 4. Rode o GerarManifesto.ps1 (-Version 1.0.1), faca commit e push.
+Jogadores: usam o atalho de sempre do Zika 99z.exe. Na primeira vez, quem tem o cliente antigo
+deve rodar uma vez o Atualizar.bat (ou baixar a pasta nova); depois disso o proprio launcher se atualiza.
+O launcher se atualiza renomeando o exe em uso para "Zika 99z.exe.old" (apagado na proxima abertura).
+Se o servidor estiver fora do ar ele abre o jogo normalmente.
