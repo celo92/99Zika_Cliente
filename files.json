@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.0",
+    "version":  "1.0.1",
     "files":  [
                   {
                       "path":  "ddraw.dll",
@@ -7,9 +7,14 @@
                       "sha256":  "a2d6598c16ae5a96a5dd2abeaf1e696e0ffdd20bbdf10bb1dcaf2a0ee0999cae"
                   },
                   {
-                      "path":  "Mega Rox.exe",
+                      "path":  "Mega Rox Game.exe",
                       "size":  2433024,
                       "sha256":  "aca933cdf9dc7184221fdf18cc8e32746c192331e1fc79b686ec772f4af65a1a"
+                  },
+                  {
+                      "path":  "Mega Rox.exe",
+                      "size":  15872,
+                      "sha256":  "a0f157670f5ea61006bcaaa77a6fbcd944c8855294bbf5c2bbb2a1fbefb3713b"
                   },
                   {
                       "path":  "Tibia.dat",
