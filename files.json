@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.2",
+    "version":  "1.0.3",
     "files":  [
                   {
                       "path":  "ddraw.dll",
@@ -29,7 +29,7 @@
                   {
                       "path":  "Tibia.pic",
                       "size":  1918489,
-                      "sha256":  "4b43d19a6a546b532a97d9017f9f7f49d30f35d1b990fa1e33178a4418722825"
+                      "sha256":  "01e64c22a4e5bb039eb75b4f031b7a15bb639cf15acc1b3daa65e4f6c5f0c224"
                   },
                   {
                       "path":  "Tibia.spr",
