@@ -1,5 +1,5 @@
 {
-    "version":  "1.0.9",
+    "version":  "1.1.1",
     "files":  [
                   {
                       "path":  "config.json",
@@ -38,8 +38,8 @@
                   },
                   {
                       "path":  "Zika 99z.exe",
-                      "size":  15872,
-                      "sha256":  "a0f157670f5ea61006bcaaa77a6fbcd944c8855294bbf5c2bbb2a1fbefb3713b"
+                      "size":  16384,
+                      "sha256":  "7a244ad4cee237f55ddf84a8af28ef0d2bba6385aef20705ed3d224ccbdfa19d"
                   }
               ]
 }
