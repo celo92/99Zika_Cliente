@@ -1,5 +1,5 @@
 {
-    "version":  "1.1.9",
+    "version":  "1.2.3",
     "files":  [
                   {
                       "path":  "config.json",
@@ -34,12 +34,12 @@
                   {
                       "path":  "Zika 99z Game.exe",
                       "size":  2433024,
-                      "sha256":  "e8a21b55bbc037938c2216bb379b65e0fa18f87eef14266385c426a940bf8fd9"
+                      "sha256":  "3a7282ab76ba2462e06672eb4cfb812a1ab221dcebddef865b9110ce0d8d0167"
                   },
                   {
                       "path":  "Zika 99z.exe",
                       "size":  16384,
-                      "sha256":  "0d59672d5c004129a52b5c774239331056ada8674b8b047f2722e0a6e80e16fc"
+                      "sha256":  "716fb475dd325fe656d5b0d05f9fe16c024622c15691c922f3d2bf7513c07cc1"
                   }
               ]
 }
